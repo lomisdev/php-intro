@@ -1,0 +1,32 @@
+{
+  "name": "saint/php-intro",
+  "version": "1.0.0",
+  "authors": [
+    {
+      "name": "lomis",
+      "email": "lomisdev34@outlook.com"
+    }
+  ],
+  "require": {
+    "illuminate/collections": "^13.45"
+  },
+  "autoload": {
+    "psr-4": {
+      "Core\\": "Core/",
+      "Http\\": "Http/"
+    }
+  },
+  "require-dev": {
+    "pestphp/pest": "^5.3"
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Tests\\": "tests/"
+    }
+  },
+  "config": {
+    "allow-plugins": {
+      "pestphp/pest-plugin": true
+    }
+  }
+}
